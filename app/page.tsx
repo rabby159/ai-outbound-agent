@@ -1,5 +1,3 @@
-"use client";
-
 import { useState } from "react";
 
 type ResearchResult = {
@@ -56,7 +54,7 @@ export default function Home() {
         {/* Header */}
         <header className="space-y-2">
           <span className="inline-block text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-3 py-1 rounded-full">
-            Phase 03 · GTM Engineering
+            GTM Engineering
           </span>
           <h1 className="text-3xl md:text-4xl font-bold tracking-tight">
             AI Outbound Research Agent
